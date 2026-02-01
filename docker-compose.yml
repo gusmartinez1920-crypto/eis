@@ -1,0 +1,7 @@
+services:
+  eis-analyzer:
+    build: .
+    volumes:
+      - ./data/processed:/app/data/processed
+      - ./data/raw:/app/data/raw
+    container_name: antigravity-eis-container
